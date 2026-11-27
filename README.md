@@ -1,7 +1,6 @@
 # trysac-audio-loudness-normalizer
 
 [![Python Version](https://img.shields.io/pypi/pyversions/trysac-audio-loudness-normalizer.svg)](https://pypi.org/project/trysac-audio-loudness-normalizer/)
-[![PyPI](https://img.shields.io/pypi/v/trysac-audio-loudness-normalizer.svg)](https://pypi.org/project/trysac-audio-loudness-normalizer/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 Pure Python implementation of ITU-R BS.1770-4 integrated loudness measurement and normalization for PCM WAV audio. No runtime dependencies; the package uses only the standard library (`wave`, `math`, `array`, `io`, `logging`, `dataclasses`).
@@ -16,8 +15,10 @@ Pure Python implementation of ITU-R BS.1770-4 integrated loudness measurement an
 
 ## Installation
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```bash
-pip install trysac-audio-loudness-normalizer
+pip install "git+https://github.com/Trysac/u298-audio-loudness-normalizer"
 ```
 
 ## Usage
